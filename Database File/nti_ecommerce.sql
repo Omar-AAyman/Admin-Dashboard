@@ -72,8 +72,8 @@ CREATE TABLE `admins` (
 --
 
 INSERT INTO `admins` (`id`, `name`, `phone`, `email`, `email_verified_at`, `password`, `remember_token`, `created_at`, `updated_at`) VALUES
-(3, 'Omar Ayman', '01149685494', 'omaraymn411@gmail.com', '2022-04-27 04:39:06', '$2y$10$lQpdjXp79ANX0CTIV2/EPuzCpCXeG/7qWhQeoVdE4KF7thasOiTca', NULL, '2022-04-27 04:31:19', '2022-04-27 04:39:06'),
-(4, 'Ghada Mohamed', '01121844502', 'ghadamohamed24979@gmail.com', '2022-04-27 12:09:20', '$2y$10$oRDqQn1755z4lJ5DAFesGOeLZKVkfCGzlcj3S1VnNBqkLx7IF2R4y', 'jERJ0k5UKX9wOnqBRaODRgpGr0Mmxo2wRKFAXiMCkT6sZZS8BEDiDrTzjyzr', '2022-04-27 12:04:44', '2022-04-27 12:09:20');
+(3, 'Omar Ayman', '01149685494', 'admin@example.com', '2022-04-27 04:39:06', '$2y$10$lQpdjXp79ANX0CTIV2/EPuzCpCXeG/7qWhQeoVdE4KF7thasOiTca', NULL, '2022-04-27 04:31:19', '2022-04-27 04:39:06'),
+(4, 'Ghada Mohamed', '01121844502', 'user3@example.com', '2022-04-27 12:09:20', '$2y$10$oRDqQn1755z4lJ5DAFesGOeLZKVkfCGzlcj3S1VnNBqkLx7IF2R4y', 'jERJ0k5UKX9wOnqBRaODRgpGr0Mmxo2wRKFAXiMCkT6sZZS8BEDiDrTzjyzr', '2022-04-27 12:04:44', '2022-04-27 12:09:20');
 
 -- --------------------------------------------------------
 
@@ -272,7 +272,7 @@ CREATE TABLE `password_resets` (
 --
 
 INSERT INTO `password_resets` (`email`, `token`, `created_at`) VALUES
-('omaraymn411@gmail.com', '$2y$10$ZayItH5en4LUihs4eFKlAulz5zAPIstp/HHgQspXNMZu85DEbJgum', '2022-04-27 03:18:59');
+('admin@example.com', '$2y$10$ZayItH5en4LUihs4eFKlAulz5zAPIstp/HHgQspXNMZu85DEbJgum', '2022-04-27 03:18:59');
 
 -- --------------------------------------------------------
 
@@ -465,7 +465,7 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `first_name`, `last_name`, `email`, `phone`, `password`, `gender`, `status`, `verification_code`, `email_verified_at`, `created_at`, `updated_at`) VALUES
-(34, 'Ahmed', 'Salim', 'ahmed.salim.2097@gmail.com', '01128835786', '$2y$10$zFVwmYrguf.eYZC1kwChEelOwkApcopWDyLTWWgiDGWyZuzsdbv.S', 'm', 1, 30077, NULL, '2022-07-13 04:29:58', '2022-07-13 04:29:58');
+(34, 'Ahmed', 'Salim', 'user2@example.com', '01128835786', '$2y$10$zFVwmYrguf.eYZC1kwChEelOwkApcopWDyLTWWgiDGWyZuzsdbv.S', 'm', 1, 30077, NULL, '2022-07-13 04:29:58', '2022-07-13 04:29:58');
 
 -- --------------------------------------------------------
 
